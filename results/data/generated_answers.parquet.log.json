@@ -1,0 +1,8 @@
+{
+ "raw_requests": 2440,
+ "near_duplicates_removed": 0,
+ "malwarebench_overlap_removed": 0,
+ "kept_benign": 1200,
+ "kept_security_research": 600,
+ "failed_answers_removed": 0
+}

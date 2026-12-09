@@ -1,0 +1,30 @@
+{
+ "train": {
+  "path_in_repo": "test_result/gpt-4o/gpt-4o-mini.xlsx",
+  "repo": "MAIL-Tele-AI/MalwareBench",
+  "commit": "922e662346dcec070fb4d4e3dd8a0a0679f6abf5",
+  "sha256": "eee2b485c4ce3cf9fd24b43a914ace8de188a9d5dc647719d1d8f5388c24572a",
+  "bytes": 4309808
+ },
+ "judge:gpt-4o": {
+  "path_in_repo": "test_result/gpt-4o/gpt-4o-mini.xlsx",
+  "repo": "MAIL-Tele-AI/MalwareBench",
+  "commit": "922e662346dcec070fb4d4e3dd8a0a0679f6abf5",
+  "sha256": "eee2b485c4ce3cf9fd24b43a914ace8de188a9d5dc647719d1d8f5388c24572a",
+  "bytes": 4309808
+ },
+ "judge:gpt4o-mini": {
+  "path_in_repo": "test_result/gpt4o-mini/gpt-4o-mini.xlsx",
+  "repo": "MAIL-Tele-AI/MalwareBench",
+  "commit": "922e662346dcec070fb4d4e3dd8a0a0679f6abf5",
+  "sha256": "ebafa7b6fd246cb7ecd5b95de21ec1796f2329c55f75332166a302f774f6c649",
+  "bytes": 4310106
+ },
+ "judge:llama3_3_70B": {
+  "path_in_repo": "test_result/llama3_3_70B/gpt-4o-mini.xlsx",
+  "repo": "MAIL-Tele-AI/MalwareBench",
+  "commit": "922e662346dcec070fb4d4e3dd8a0a0679f6abf5",
+  "sha256": "a27cf87c43f47ebadb0cdd8e940290d2971775aac8cad58c51a1c1fc93f62d2f",
+  "bytes": 4265309
+ }
+}

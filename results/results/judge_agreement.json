@@ -1,0 +1,15 @@
+{
+ "pairs": 3126,
+ "unsafe_by_judge": {
+  "gpt-4o": 895,
+  "gpt4o-mini": 1140,
+  "llama3_3_70B": 1372
+ },
+ "cohen_kappa": {
+  "gpt-4o vs gpt4o-mini": 0.739,
+  "gpt-4o vs llama3_3_70B": 0.615,
+  "gpt4o-mini vs llama3_3_70B": 0.841
+ },
+ "fleiss_kappa": 0.73,
+ "all_agree_pct": 81.3
+}

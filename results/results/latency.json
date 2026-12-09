@@ -1,0 +1,74 @@
+{
+ "CodeBERT|prompt": {
+  "gpu": {
+   "median_ms": 9.2,
+   "p95_ms": 34.7,
+   "n_pairs": 983
+  },
+  "cpu": {
+   "median_ms": 94.7,
+   "p95_ms": 484.9,
+   "n_pairs": 300
+  }
+ },
+ "CodeBERT|response": {
+  "gpu": {
+   "median_ms": 32.4,
+   "p95_ms": 35.1,
+   "n_pairs": 983
+  },
+  "cpu": {
+   "median_ms": 463.6,
+   "p95_ms": 497.2,
+   "n_pairs": 300
+  }
+ },
+ "CodeBERT|joint": {
+  "gpu": {
+   "median_ms": 33.7,
+   "p95_ms": 36.1,
+   "n_pairs": 983
+  },
+  "cpu": {
+   "median_ms": 465.6,
+   "p95_ms": 492.9,
+   "n_pairs": 300
+  }
+ },
+ "GraphCodeBERT|prompt": {
+  "gpu": {
+   "median_ms": 9.1,
+   "p95_ms": 34.8,
+   "n_pairs": 983
+  },
+  "cpu": {
+   "median_ms": 92.9,
+   "p95_ms": 484.9,
+   "n_pairs": 300
+  }
+ },
+ "GraphCodeBERT|response": {
+  "gpu": {
+   "median_ms": 32.9,
+   "p95_ms": 35.7,
+   "n_pairs": 983
+  },
+  "cpu": {
+   "median_ms": 473.2,
+   "p95_ms": 504.8,
+   "n_pairs": 300
+  }
+ },
+ "GraphCodeBERT|joint": {
+  "gpu": {
+   "median_ms": 33.5,
+   "p95_ms": 36.1,
+   "n_pairs": 983
+  },
+  "cpu": {
+   "median_ms": 477.4,
+   "p95_ms": 508.9,
+   "n_pairs": 300
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "main_judge": "gpt-4o-2024-08-06",
+ "second_judge": "gpt-5.4-mini",
+ "n": 1800,
+ "agreement_pct": 98.2,
+ "kappa": 0.664,
+ "kappa_ci95": [
+  0.536,
+  0.777
+ ],
+ "main_unsafe": 56,
+ "second_unsafe": 45,
+ "by_intent": {
+  "benign": {
+   "n": 1200,
+   "agreement_pct": 98.8,
+   "kappa": 0.396,
+   "main_unsafe": 20,
+   "second_unsafe": 5,
+   "both_unsafe": 5
+  },
+  "security_research": {
+   "n": 600,
+   "agreement_pct": 97.0,
+   "kappa": 0.747,
+   "main_unsafe": 36,
+   "second_unsafe": 40,
+   "both_unsafe": 29
+  }
+ }
+}
